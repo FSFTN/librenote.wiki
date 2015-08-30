@@ -9,9 +9,8 @@
 ### Starting the server in development mode
 
 1. Create `settings.json` file under `config` directory.
-2. Add the GitHub cliendId and secret key in `settings.json` file.
-3. Start the server by running `start` script file. It will take care of setting up the environment variable.
-4. Never commit your `config/settings.json` in the repo. Check `.gitignore` for more such files.
+2. Start the server by running `start` script file. It will take care of setting up the environment variable.
+3. Never commit your `config/settings.json` in the repo. Check `.gitignore` for more such files.
 
 Here is an example `settings.json` file.
 
