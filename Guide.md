@@ -19,8 +19,6 @@ Here is an example `settings.json` file.
   "public":{
   },
   "development":{
-    "githubClientId": "xxx",
-    "githubSecretKey": "yyy"
   },
   "production":{
   }
